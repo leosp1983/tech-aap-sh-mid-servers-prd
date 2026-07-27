@@ -1,0 +1,11 @@
+- name: Coletando as informações do serviço mid.service
+  ansible.builtin.service_facts:
+
+- name: Restart do serviço mid.service
+  ansible.builtin.service:
+    name: mid.service
+    state: restarted
+    enabled: true
+  when: 
+    - ansible_facts.services['mid.service'] is defined
+    - ansible_facts.services['mid.service'].state == "stopped"

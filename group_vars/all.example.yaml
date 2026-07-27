@@ -1,0 +1,6 @@
+---
+# Copie para group_vars/all.yaml e preencha com valores reais.
+# Depois, proteja-o com: ansible-vault encrypt group_vars/all.yaml
+
+user: "coloque-aqui-o-usuario-ssh"
+pass: "coloque-aqui-a-senha-ssh"
